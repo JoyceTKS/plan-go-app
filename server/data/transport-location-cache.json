@@ -1,0 +1,104 @@
+{
+  "singapore": {
+    "airport-changi-airport": {
+      "lat": 1.3255016,
+      "lng": 103.849091,
+      "displayName": "Changi Airport T2 Famous Fried Fish Fishball Noodle, 411, Balestier Road, Balestier, Whampoa, Novena, Central Region, Singapore, 329930, Singapore"
+    },
+    "mall-ion-orchard": {
+      "lat": 1.3039479,
+      "lng": 103.8319051,
+      "displayName": "ION Orchard, 2, Orchard Turn, Boulevard, Orchard, Central Region, Singapore, 238801, Singapore"
+    }
+  },
+  "johor": {
+    "airport-senai-international-airport": {
+      "lat": 1.6418166,
+      "lng": 103.6672134,
+      "displayName": "Lapangan Terbang Antarabangsa Senai, Jalan Jumbo, Kulai, Johor, 81000, Malaysia"
+    },
+    "mall-johor-bahru-city-square": {
+      "lat": 1.4616886,
+      "lng": 103.7640037,
+      "displayName": "Johor Bahru City Square, 106-108, Jalan Wong Ah Fook, Kampung Ah Siang, Johor Bahru, Johor, 80000, Malaysia"
+    },
+    "mall-ksl-city-mall": {
+      "lat": 1.4853626,
+      "lng": 103.7623222,
+      "displayName": "KSL City Mall, 33, Jalan Seladang, Century Garden, Johor Bahru, Johor, 80250, Malaysia"
+    },
+    "mall-mid-valley-southkey": {
+      "lat": 1.5009732,
+      "lng": 103.7777493,
+      "displayName": "The Mall, Mid Valley Southkey, Jalan Bakar Batu, Taman Sentosa, Kampung Bakar Batu, Johor Bahru, Johor, 81100, Malaysia"
+    }
+  },
+  "perak": {
+    "airport-sultan-azlan-shah-airport": {
+      "lat": 4.5666164,
+      "lng": 101.0904298,
+      "displayName": "Lapangan Terbang Sultan Azlan Shah, Jalan Pasir Pinji 16, Pasir Pinji, Majlis Bandaraya Ipoh, Kinta, Perak, 31650, Malaysia"
+    },
+    "mall-ipoh-parade": {
+      "lat": 4.5960075,
+      "lng": 101.0901079,
+      "displayName": "Ipoh Parade, 105, Jalan Sultan Abdul Jalil, Fair Park, Kampung Kuchai, Majlis Bandaraya Ipoh, Kinta, Perak, 30300, Malaysia"
+    }
+  },
+  "kuala_lumpur": {
+    "mall-suria-klcc": {
+      "lat": 3.1573751,
+      "lng": 101.7123797,
+      "displayName": "Suria KLCC, Persiaran Petronas, Kuala Lumpur City Centre, Kampung Cendana, Kuala Lumpur, 50088, Malaysia"
+    },
+    "mall-pavilion-kuala-lumpur": {
+      "lat": 3.149154,
+      "lng": 101.7129531,
+      "displayName": "Pavilion Kuala Lumpur, 168, Jalan Bukit Bintang, Pinggiran TRX, Bukit Bintang, Kuala Lumpur, 55100, Malaysia"
+    }
+  },
+  "sabah": {
+    "airport-sandakan-airport": {
+      "lat": 5.8998081,
+      "lng": 118.0570842,
+      "displayName": "Lapangan Terbang Sandakan, Bulatan Airport, Batu 7 1/2, Kampung Sungai Obar, Sandakan District, Bahagian Sandakan, Sabah, 90716, Malaysia"
+    },
+    "airport-kota-kinabalu-international-airport": {
+      "lat": 5.9336062,
+      "lng": 116.0497867,
+      "displayName": "Lapangan Terbang Antarabangsa Kota Kinabalu, Jalan Tanjung Aru, Kampung Tanjung Aru Baru, Tanjung Aru, Kota Kinabalu, Bahagian Pantai Barat, Sabah, 88803, Malaysia"
+    },
+    "hotel-shangri-la-tanjung-aru": {
+      "lat": 5.940917,
+      "lng": 116.058704,
+      "displayName": "Taman Shangri-La Heights, Kota Kinabalu, Bahagian Pantai Barat, Sabah, 88808, Malaysia"
+    },
+    "mall-imago-shopping-mall": {
+      "lat": 5.9709137,
+      "lng": 116.0664165,
+      "displayName": "Imago, Jalan Coastal, Sadong Jaya, Kota Kinabalu, Bahagian Pantai Barat, Sabah, 88100, Malaysia"
+    },
+    "bus-terminal-inanam-bus-terminal": {
+      "lat": 5.9946012,
+      "lng": 116.1286163,
+      "displayName": "Terminal Bas Luar Daerah, Jalan Perdagangan 11, Inanam Business Centre, Inanam, Kota Kinabalu, Bahagian Pantai Barat, Sabah, 88400, Malaysia"
+    }
+  },
+  "sarawak": {
+    "airport-miri-airport": {
+      "lat": 4.3215255,
+      "lng": 113.9854499,
+      "displayName": "Lapangan Terbang Miri, Lorong Riam Jaya 5, Kampung Riam Jaya, Miri, Bahagian Miri, Sarawak, 98009, Malaysia"
+    },
+    "airport-kuching-international-airport": {
+      "lat": 1.4882398,
+      "lng": 110.3517598,
+      "displayName": "Lapangan Terbang Antarabangsa Kuching, Jalan Kampung Sungai Tapang, Kampung Sungai Tapang, Kuching, Bahagian Kuching, Sarawak, 93722, Malaysia"
+    },
+    "mall-the-spring-kuching": {
+      "lat": 1.5355063,
+      "lng": 110.3581913,
+      "displayName": "The Spring Shopping Mall, Persiaran Spring, Kuching, Bahagian Kuching, Sarawak, 93300, Malaysia"
+    }
+  }
+}

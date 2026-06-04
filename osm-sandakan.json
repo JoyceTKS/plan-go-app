@@ -1,0 +1,262 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-05-25T03:34:25Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1810990049,
+  "lat": 5.8833910,
+  "lon": 118.0330548,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1971316446,
+  "lat": 5.8554522,
+  "lon": 118.0786138,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Bus Stop Kim Fung Seberang",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1971316449,
+  "lat": 5.8556425,
+  "lon": 118.0784385,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Kim Fung",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1973412037,
+  "lat": 5.8646309,
+  "lon": 118.0601432,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1973412038,
+  "lat": 5.8644742,
+  "lon": 118.0598852,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1977420035,
+  "lat": 5.8771122,
+  "lon": 118.0522860,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Bus Stop Persekutuan",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1977420036,
+  "lat": 5.8818060,
+  "lon": 118.0460669,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Bus Stop Taman Rimba",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1977420037,
+  "lat": 5.8834463,
+  "lon": 118.0300995,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Sekolah Syn Hua",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1977420038,
+  "lat": 5.8550072,
+  "lon": 118.0756387,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Yu Yuan",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1977536794,
+  "lat": 5.8369523,
+  "lon": 118.0999160,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 1978790638,
+  "lat": 5.8377581,
+  "lon": 118.1084813,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1978790639,
+  "lat": 5.8600327,
+  "lon": 118.1042382,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Sek. Men. Tiong Hwa",
+    "name:ms": "Sek. Men. Tiong Hwa",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2264595468,
+  "lat": 5.8131058,
+  "lon": 118.0724797,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2264595471,
+  "lat": 5.8129577,
+  "lon": 118.0726704,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3224698914,
+  "lat": 5.8147528,
+  "lon": 118.0764387,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3228011177,
+  "lat": 5.8298506,
+  "lon": 118.0747248,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3228049065,
+  "lat": 5.8353364,
+  "lon": 118.0584382,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3228049076,
+  "lat": 5.8335857,
+  "lon": 118.0699467,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3232530879,
+  "lat": 5.8094924,
+  "lon": 118.0690563,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 3232565164,
+  "lat": 5.8379194,
+  "lon": 118.1079118,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+}
+
+  ]
+}
